@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: 1.29.8
+    created: "2026-05-01T13:22:11.997745195-05:00"
+    description: A Helm chart for deploying Nginx to K8s
+    digest: d05f145e9f065f749944900a89bfc01ffbd8bc4f7a3e2f47ac0bc55c446d5af5
+    name: nginx
+    type: application
+    urls:
+    - nginx-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-05-01T13:22:11.99642396-05:00"
